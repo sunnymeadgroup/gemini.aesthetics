@@ -1,6 +1,6 @@
 // Keeps the app shell available offline. Bookings always come live from the server.
-const CACHE = "gemini-v1";
-const SHELL = ["/", "/index.html", "/admin.html", "/manifest.webmanifest", "/admin.webmanifest", "/icons/icon-192.png", "/icons/admin-192.png"];
+const CACHE = "gemini-v1-modular";
+const SHELL = ["/styles/index.css","/scripts/index.js","/styles/admin.css","/scripts/admin.js","/styles/pay.css","/scripts/pay.js","/", "/index.html", "/admin.html", "/manifest.webmanifest", "/admin.webmanifest", "/icons/icon-192.png", "/icons/admin-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
