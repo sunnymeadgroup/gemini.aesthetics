@@ -1,0 +1,26 @@
+
+    :root { --ink: #2b2725; --muted: #7d746f; --paper: #fbf9f6; --cream: #f3eee8; --rose: #c9a79c; --rose-dark: #a9857a; --rose-soft: #efe2dc; --line: #e6ddd6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Inter", system-ui, sans-serif; font-weight: 300; color: var(--ink); background: var(--cream); line-height: 1.6; }
+    .wrap { max-width: 460px; margin: 0 auto; padding: 40px 20px 60px; }
+    .brand { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.5rem; text-decoration: none; color: var(--ink); display: block; text-align: center; margin-bottom: 24px; }
+    .brand em { color: var(--rose-dark); }
+    .card { background: #fff; border-radius: 22px; padding: 28px; border: 1px solid var(--line); }
+    .demo { background: var(--rose-soft); border-radius: 12px; padding: 12px 14px; font-size: 0.88rem; margin-bottom: 20px; }
+    .demo b { font-weight: 500; }
+    h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; font-size: 2rem; margin: 0 0 4px; }
+    .amount { font-family: "Cormorant Garamond", Georgia, serif; font-size: 2.6rem; margin: 6px 0 2px; }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    .row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 0.93rem; gap: 12px; }
+    .row span:first-child { color: var(--muted); }
+    .row span:last-child { text-align: right; }
+    label { display: block; font-size: 0.8rem; color: var(--muted); margin: 16px 0 6px; }
+    input { width: 100%; padding: 14px; border: 1px solid var(--line); border-radius: 12px; font: inherit; font-size: 1rem; background: #fff; color: var(--ink); }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .btn { display: block; width: 100%; margin-top: 22px; padding: 16px; border-radius: 999px; border: 0; background: var(--ink); color: #fff; font: inherit; font-weight: 500; font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; }
+    .btn:hover { background: var(--rose-dark); }
+    .btn:disabled { opacity: 0.5; cursor: default; }
+    .cancel { display: block; text-align: center; margin-top: 16px; color: var(--muted); font-size: 0.88rem; }
+    .err { color: #b0443a; font-size: 0.9rem; margin-top: 12px; min-height: 1em; }
+    .lock { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 14px; font-size: 0.8rem; color: var(--muted); }
+  
